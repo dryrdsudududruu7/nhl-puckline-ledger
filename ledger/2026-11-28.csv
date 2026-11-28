@@ -118,3 +118,6 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result
 2026-11-28T18:19:56Z,2026-11-28,WSH at STL,WSH under 3.5 goals,Research only,58%,e711ded6036907017997e14171a446113d035ec7b88a205a49784cb715fc1819,
 2026-11-28T18:19:56Z,2026-11-28,MTL at VGK,Jakub Dobes over 24.5 saves,Research only,54%,929a54735f006af5ecab33fb7f163a961d959b064e8a81172a6acf0c2c2bf31a,
 2026-11-28T18:19:56Z,2026-11-28,MTL at VGK,VGK +1.5,Research only,77%,7faedacfce0fd4fb81892a75efd6d7e3551c1dd6831e4a74c32f356bca4cd257,
+2026-11-28T22:12:01Z,2026-11-28,TBL at FLA,Over 5.5 goals,Research only,59%,0f6a312861ad946b3dbeafcc449d3793ed6e5aa117bbecf7e7d9916d50446896,
+2026-11-28T22:12:01Z,2026-11-28,NYI at PHI,Matthew Schaefer under 2.5 shots on goal,Research only,45%,94102a5c214641fbe0e9c2cc718234396e5d8ad943321c2efad33663e165c65f,
+2026-11-28T22:12:01Z,2026-11-28,TOR at PIT,Tommy Novak under 2.5 shots on goal,Research only,68%,5007ca38e509a4243d6c41a9853143af3278915e73fe69c0c537023e29eb09ca,
