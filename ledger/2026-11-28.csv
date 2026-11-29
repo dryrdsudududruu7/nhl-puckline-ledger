@@ -5,8 +5,8 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result
 2026-11-28T03:52:52Z,2026-11-28,SJS at COL,Cale Makar: 1+ assists,Research only,62%,0fcda481c6105904061efa1c7a412a5c4a02c060467859058a0224bc347138a8,
 2026-11-28T03:52:52Z,2026-11-28,SJS at COL,Martin Necas: 1+ assists,Research only,51%,e19e771a6a97fd6aef6a0ba0d2f8a0800782fe5f3823adfc91bdba7509cffa4d,
 2026-11-28T03:52:52Z,2026-11-28,SJS at COL,Macklin Celebrini to score,Research only,40%,95187ba6c1280702a7a85c1d5e71ef9e6e3bb72dbbd7c51b7bcf06343c45f18d,
-2026-11-28T03:52:52Z,2026-11-28,UTA at DAL,UTA to win,Research only,44%,5518b867cde50b62566fa773c912f8a027a9cb36dac36d979acd9b12e1c16541,
-2026-11-28T03:52:52Z,2026-11-28,UTA at DAL,Under 4.5 goals,Research only,28%,e351c4e487714733111b253fdbbcd9ce659dd35c1b01d479ff29505ab2e5b971,
+2026-11-28T03:52:52Z,2026-11-28,UTA at DAL,UTA to win,Research only,44%,5518b867cde50b62566fa773c912f8a027a9cb36dac36d979acd9b12e1c16541,lost
+2026-11-28T03:52:52Z,2026-11-28,UTA at DAL,Under 4.5 goals,Research only,28%,e351c4e487714733111b253fdbbcd9ce659dd35c1b01d479ff29505ab2e5b971,lost
 2026-11-28T03:52:52Z,2026-11-28,NSH at DET,Filip Forsberg to score,Research only,35%,35a68771dc0d37ccaf042af2974abdb9074390b84126a5c72d87f80fda67da16,
 2026-11-28T03:52:52Z,2026-11-28,NSH at DET,NSH +1.5,Research only,74%,70afa9be6a0fc38c84090238e917cb0f77af2ed62291eb9d538a65ac77f254c7,won
 2026-11-28T03:52:52Z,2026-11-28,NSH at DET,Under 4.5 goals,Research only,28%,fb2673c72667cdd075b5ab8ebdd8db7bd92397e080430de79ffa84afd447b73c,lost
@@ -16,8 +16,8 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result
 2026-11-28T03:52:52Z,2026-11-28,TBL at FLA,Brandon Hagel: 1+ points,Research only,62%,fdb881a40ac71c3023eccfa6b97b185fc320c6e190e773811170bda2daa12727,
 2026-11-28T03:52:52Z,2026-11-28,ANA at LAK,Artemi Panarin to score,Research only,40%,e111665292a5a6d2fa544fab144e66734f57bec6d5ddba9fdb29f5b995979920,
 2026-11-28T03:52:52Z,2026-11-28,ANA at LAK,Brandt Clarke under 1.5 shots on goal,Research only,51%,5f74204bc43795139b4a30af6703be1378cbab8dc79f93e531eda673abc98f4c,
-2026-11-28T03:52:52Z,2026-11-28,ANA at LAK,ANA under 2.5 goals,Research only,48%,5d0d0afc01395354d6f30bc8e99d9f8843de4294cfa6fb91d30086c8d32c9b91,
-2026-11-28T03:52:52Z,2026-11-28,ANA at LAK,Under 6.5 goals,Research only,57%,3ab0b7a3bd1216ddf14a8df8651d7a5f762834cb07a1077a23430ea74cf517fb,
+2026-11-28T03:52:52Z,2026-11-28,ANA at LAK,ANA under 2.5 goals,Research only,48%,5d0d0afc01395354d6f30bc8e99d9f8843de4294cfa6fb91d30086c8d32c9b91,lost
+2026-11-28T03:52:52Z,2026-11-28,ANA at LAK,Under 6.5 goals,Research only,57%,3ab0b7a3bd1216ddf14a8df8651d7a5f762834cb07a1077a23430ea74cf517fb,lost
 2026-11-28T03:52:52Z,2026-11-28,WPG at NJD,Luke Hughes: no point,Research only,50%,4b573ab6add338c5615553ed48917232ef1ee0751a64254274369cf3321dcf21,
 2026-11-28T03:52:52Z,2026-11-28,WPG at NJD,WPG +1.5,Research only,65%,44ef113d5f63916156b5965c5916c3c17948f39f6bcd8de6abd6e6ec3d70063d,won
 2026-11-28T03:52:52Z,2026-11-28,WPG at NJD,NJD under 3.5 goals,Research only,56%,7aafa6e17f6f8f31982fa4c15296260e0db0bf506da164509001ff26289f7c45,won
@@ -33,8 +33,8 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result
 2026-11-28T03:52:52Z,2026-11-28,TOR at PIT,John Tavares to score,Research only,31%,da8748d15a6bca4921c27e52461d88cc60390dc8c3cb1b7a5fa7a2c4bd60cee4,
 2026-11-28T03:52:52Z,2026-11-28,TOR at PIT,Under 6.5 goals,Research only,49%,2398f780d54bbc468d0479dac9793bd66319170a4ca29fef6f3e921ebc7aef13,won
 2026-11-28T03:52:52Z,2026-11-28,EDM at SEA,Mackie Samoskevich to score,Research only,23%,9cd3008a92361ba6532d9e36ecd171ed318848b153ec8703864b067be8fade2c,
-2026-11-28T03:52:52Z,2026-11-28,EDM at SEA,SEA +1.5,Research only,66%,d88876a9a41f79759261e187f96ab0c3e6c530ed806bdba293238e28750ce2dc,
-2026-11-28T03:52:52Z,2026-11-28,EDM at SEA,Under 6.5 goals,Research only,51%,468f532cec04c4fe3a54e5f438e565d58b88c3e7804710bf731c834391bf2838,
+2026-11-28T03:52:52Z,2026-11-28,EDM at SEA,SEA +1.5,Research only,66%,d88876a9a41f79759261e187f96ab0c3e6c530ed806bdba293238e28750ce2dc,won
+2026-11-28T03:52:52Z,2026-11-28,EDM at SEA,Under 6.5 goals,Research only,51%,468f532cec04c4fe3a54e5f438e565d58b88c3e7804710bf731c834391bf2838,won
 2026-11-28T03:52:52Z,2026-11-28,WSH at STL,WSH to win,Experimental (unproven),53%,992d6892eae09d29bfc1763408b457244e398a2e673b37046e147925c0c04ee3,won
 2026-11-28T03:52:52Z,2026-11-28,WSH at STL,Jake Neighbours under 1.5 shots on goal,Research only,50%,64053fcb538ea95a440d6fcd56ad8572f41030cda1fdfe4dddc85548cf8d8c95,
 2026-11-28T03:52:52Z,2026-11-28,WSH at STL,Mason McTavish under 2.5 shots on goal,Research only,64%,77f0879d5ca8adc63febca87637524c3806dec86d89a4186d692ea91e00153b2,
