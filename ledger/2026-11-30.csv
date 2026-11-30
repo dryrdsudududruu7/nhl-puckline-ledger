@@ -35,3 +35,6 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result
 2026-11-30T04:20:33Z,2026-11-30,MTL at UTA,Lane Hutson under 1.5 shots on goal,Research only,47%,ad2fc386bcaf4ea673d5e2c5a6e5010c3b50bcf682598e5bc41ac71886852be0,
 2026-11-30T08:27:53Z,2026-11-30,CAR at NYR,William Carrier: no assist,Research only,79%,b0a63e7a5fc38d66b9f96bcf133acf8f824d98f525f5184def9b6d6fe8b31978,
 2026-11-30T08:27:53Z,2026-11-30,CBJ at PIT,PIT +1.5,Research only,77%,24dbfd6b8dfefb92b792146b3a360e74c6839cfb2f110b7f4d0ca06b131ac5bb,
+2026-11-30T10:03:09Z,2026-11-30,OTT at NSH,Fabian Zetterlund under 1.5 shots on goal,Research only,45%,02224e40fafdd02f3f67aacf700fa7ef6eb9ae46a8f5b460fe3b3d7d0373aa00,
+2026-11-30T10:03:09Z,2026-11-30,CAR at NYR,William Carrier: no point,Research only,69%,ccfa5398207cbe00feac59dc503d42cb923d89657afb3e903b1813dc53cb0816,
+2026-11-30T10:03:09Z,2026-11-30,PHI at TOR,Nick Paul under 1.5 shots on goal,Research only,60%,3e25db93531a672e5829221f7bed67bdbb50eeee84a885c50deb700cb39a9db6,
