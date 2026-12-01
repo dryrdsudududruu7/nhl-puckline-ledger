@@ -1,52 +1,52 @@
-logged_at_utc,game_day,game,pick,label,model_chance,commitment,result
-2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,Filip Forsberg to score,Research only,34%,ece229b67b7fcbea86226fc0803ebdf669ffea268ffe0be9fb55b62f111ebc76,
-2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,NSH +1.5,Research only,73%,613fee8131c4a7ee95db78d9c2ab681f2ea791ac4bd316be0b4894a9d3cf74a5,won
-2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,NSH over 2.5 goals,Research only,59%,2ba1e9b0edb4a802891d6e24e74407ca9bc40952f1b2bfb0c44cf14abb13b21f,lost
-2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,OTT under 3.5 goals,Research only,63%,674a8343273b998d57d83d9516c14253a2699a4cfc21e71b8170768b20a04691,won
-2026-11-29T22:12:46Z,2026-11-30,CAR at NYR,NYR +1.5,Research only,65%,b61d0022331f6b70566ee7381e33cb1a4728ff8a4a047958fa3e0027da2ba3b8,
-2026-11-29T22:12:46Z,2026-11-30,CAR at NYR,CAR under 3.5 goals,Research only,58%,b2100d320b600ab8021ab961fc0080eaa47b40b14d5e969aff97afbaea044b1e,
-2026-11-29T22:12:46Z,2026-11-30,CAR at NYR,Under 6.5 goals,Research only,60%,a76cf33fa87f2dadf228913583110290571a8b30380f867aa109c1a9ffbe7aa8,
-2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,Valeri Nichushkin to score,Research only,23%,35a4ed64716b5209310cc3c0b476ed5f8b0a13a811e05a5745d3fac82b4c7769,
-2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,Tommy Novak under 1.5 shots on goal,Research only,42%,32efdd379e754396e1f192c0f753816053703e3f9152e187a16f9e7100856f6d,
-2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,Zach Werenski under 3.5 shots on goal,Research only,62%,dedd16c8c75260507f706c479c7410a6ba4d849b2c269e38707bf3059de504e2,
-2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,CBJ under 3.5 goals,Research only,63%,6b01637c74232e2f41d730bbbf57da1ea3f5ed2a769ba39be7ec2c4dfe0b4d1a,lost
-2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,PHI to win,Research only,48%,a0f0c15b5970ac2eca8aa9e5d6d5d455f1d26c2db4a5227252bd6716de910d44,
-2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,Auston Matthews to score,Research only,41%,5938f168c340781f672d8b317fa4bd4a9e8237562a7d936c77b7803ea773b2d1,
-2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,John Tavares to score,Research only,29%,7f4ef25c16e94a4c970548ea92ca2d6ed9093e8295900402284acdd877e1eda3,
-2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,Trevor Zegras under 1.5 shots on goal,Research only,45%,405df83f4e8b17b2f9bf6a6829fe9dfd582d5298f9c514e95532d16344ef84f8,
-2026-11-29T22:12:46Z,2026-11-30,MTL at UTA,UTA +1.5,Research only,75%,e482bd4462b41e06c76638cad3458fba171045d6c2d44efce142f2342d7e5ee5,
-2026-11-29T22:12:46Z,2026-11-30,MTL at UTA,MTL under 3.5 goals,Research only,62%,c953b22d7fc34253b29e8f9cc6d769f857c80a76f96befa06b159df866a5bd62,
-2026-11-29T22:12:46Z,2026-11-30,MTL at UTA,Under 6.5 goals,Research only,53%,3a438cfff46cc9e203a52c0efe62577ace6bee01b264c9afbee4a5d0288a5076,
-2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,Kyle Connor under 3.5 shots on goal,Research only,47%,92d1372a7c32abcf20efc8abcc55c542f5ccec872a658a7150aa52e48e38d83c,
-2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,Viggo Björck under 1.5 shots on goal,Research only,60%,8ebfab4862917fca159bdf08e441657a17db886f6a6aa962acdf34edb550e050,
-2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,CHI +1.5,Research only,54%,4229035162ff389e97495ee012b02e223acc338f9c42051bb33ed8d19fdc5397,
-2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,WPG under 3.5 goals,Research only,48%,b95da7b8f22f8e4e4cc014a1bfc851e227cba19e6f50a58b8bf340c82d94fbcf,
-2026-11-30T03:23:06Z,2026-11-30,OTT at NSH,Mavrik Bourque under 1.5 shots on goal,Research only,46%,de866f3403351a87cb3632ad3bf5804a1339bd29fcd784ade63717b5239185ee,
-2026-11-30T03:23:06Z,2026-11-30,CAR at NYR,Shayne Gostisbehere: no assist,Research only,59%,e45422e8508e96571114659ed8ae86ef7e419f3667b56bf3d02e6303ea03ea74,
-2026-11-30T03:23:06Z,2026-11-30,CAR at NYR,Andrei Svechnikov: no point,Research only,43%,7e0378c40da63b96e7b601757c486a4dcd4316c3f1422e7173966194edaec041,
-2026-11-30T03:23:06Z,2026-11-30,CBJ at PIT,Kent Johnson: no point,Research only,45%,3d590d8e898b26aa1538b93a20fcc98008d6a93ddf99faaf26bd18d59bcf1b98,
-2026-11-30T03:23:06Z,2026-11-30,PHI at TOR,Tyson Foerster: no point,Research only,54%,fcc936b75a156bdc626bc03862f763b854f948115e09e13254dfe991f75a50b1,
-2026-11-30T03:23:06Z,2026-11-30,PHI at TOR,Kirill Marchenko: no point,Research only,44%,f9359762b2ac58fe238192424c368ec3816c44b4fcf2157f3afa96fe84172688,
-2026-11-30T03:23:06Z,2026-11-30,PHI at TOR,Trevor Zegras: no point,Research only,47%,a62d58a85127e26c9517de650fd5b6b05083e090baab798fb186a26aae62c8fb,
-2026-11-30T03:23:06Z,2026-11-30,MTL at UTA,Cole Caufield: no assist,Research only,61%,136f2a32ab4cb498d1a8b2c10fc5fd10a7af8d6f0e4d4e4094ecded155f863a5,
-2026-11-30T03:23:06Z,2026-11-30,MTL at UTA,Logan Cooley: no assist,Research only,53%,ed25f8c897e4a429f9de78b425ed1de7c7de661a9f38b5bcea2f7211d9c1d3cd,
-2026-11-30T03:23:06Z,2026-11-30,CHI at WPG,Neal Pionk: no point,Research only,50%,23c7f09af2b06c752a134eb3dd3e29e1e13b92114106531e46ef865615a3d6db,
-2026-11-30T03:23:06Z,2026-11-30,CHI at WPG,Sam Rinzel under 1.5 shots on goal,Research only,50%,c4e23aa332b720c193c31d540dbfe19be20b5eb55f984abf6da7fa12143b3e4d,
-2026-11-30T04:20:33Z,2026-11-30,MTL at UTA,Lane Hutson under 1.5 shots on goal,Research only,47%,ad2fc386bcaf4ea673d5e2c5a6e5010c3b50bcf682598e5bc41ac71886852be0,
-2026-11-30T08:27:53Z,2026-11-30,CAR at NYR,William Carrier: no assist,Research only,79%,b0a63e7a5fc38d66b9f96bcf133acf8f824d98f525f5184def9b6d6fe8b31978,
-2026-11-30T08:27:53Z,2026-11-30,CBJ at PIT,PIT +1.5,Research only,77%,24dbfd6b8dfefb92b792146b3a360e74c6839cfb2f110b7f4d0ca06b131ac5bb,lost
-2026-11-30T10:03:09Z,2026-11-30,OTT at NSH,Fabian Zetterlund under 1.5 shots on goal,Research only,45%,02224e40fafdd02f3f67aacf700fa7ef6eb9ae46a8f5b460fe3b3d7d0373aa00,
-2026-11-30T10:03:09Z,2026-11-30,CAR at NYR,William Carrier: no point,Research only,69%,ccfa5398207cbe00feac59dc503d42cb923d89657afb3e903b1813dc53cb0816,
-2026-11-30T10:03:09Z,2026-11-30,PHI at TOR,Nick Paul under 1.5 shots on goal,Research only,60%,3e25db93531a672e5829221f7bed67bdbb50eeee84a885c50deb700cb39a9db6,
-2026-11-30T21:49:56Z,2026-11-30,CAR at NYR,Brandon Bussi over 20.5 saves,Research only,59%,6bcbf224d1ef887aa2a87a67268d9d568701d4b1141081f9e73f6087df4d76cd,
-2026-11-30T21:49:56Z,2026-11-30,CBJ at PIT,Kris Letang: 1+ points,Research only,38%,53d5ee4360935b84d448a39c78ea1c365a5c5ab4e834ef2c69a0806b6bd2eea4,
-2026-11-30T21:49:56Z,2026-11-30,CBJ at PIT,Hendrix Lapierre under 1.5 shots on goal,Research only,63%,ed511cf8c9453099cac6fd0e3496cbf139df54f1d87f8493f2c91408daae0b48,
-2026-11-30T21:49:56Z,2026-11-30,PHI at TOR,Morgan Rielly: 1+ assists,Research only,32%,3ccf15cd8a561a7bf18ac3562cbd6d6c678fc8ed65be838bd4c109934ac86408,
-2026-11-30T21:49:56Z,2026-11-30,PHI at TOR,Easton Cowan: 1+ points,Research only,46%,9f63b57509712747b23168c7e8c3634879439ceca8c3a4b2cd51094728ee1240,
-2026-11-30T21:49:56Z,2026-11-30,PHI at TOR,Dan Vladar under 23.5 saves,Research only,55%,5e2455fc3880022a6c7417a83e194192cb4c02130980ab063cd29cf328dcd790,
-2026-11-30T21:49:56Z,2026-11-30,MTL at UTA,Clayton Keller: no assist,Research only,45%,582079555b31d66febf32080be54de6530da5a23a04d8d9f6f1ba39deb6e23b4,
-2026-11-30T21:49:56Z,2026-11-30,MTL at UTA,Dylan Guenther under 2.5 shots on goal,Research only,52%,ba0064a04776a036ec610c5b8b84fb48e53d83cc133aa096caa50e3be663fe51,
-2026-11-30T21:49:56Z,2026-11-30,CHI at WPG,Brayden Yager: no point,Research only,75%,dfe6ea9987b7637c5667685a461c9ca3bcb8164d0b0a17b6133c5e62c866f931,
-2026-11-30T21:49:56Z,2026-11-30,CHI at WPG,Stuart Skinner over 19.5 saves,Research only,57%,c137dfc9b714d206a2759c1500c3842abaee319fee73b7d05162581ade3fd27f,
-2026-11-30T23:29:56Z,2026-11-30,CBJ at PIT,Cam Talbot over 24.5 saves,Research only,55%,ae46b326affb16cd15f590c24a969453888b36188e7d16c34732db1764c061c2,
-2026-11-30T23:29:56Z,2026-11-30,PHI at TOR,Sean Couturier: 1+ points,Research only,34%,32bb442535f25747d3cde897bc1b8d644171243ec8bf27f9a24eaa34c2f5ff63,
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,Filip Forsberg to score,Research only,34%,ece229b67b7fcbea86226fc0803ebdf669ffea268ffe0be9fb55b62f111ebc76,,NSH|OTT|20261130|player_goals|yes|Filip Forsberg|,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,NSH +1.5,Research only,73%,613fee8131c4a7ee95db78d9c2ab681f2ea791ac4bd316be0b4894a9d3cf74a5,won,NSH|OTT|20261130|puck_line|home||1.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,NSH over 2.5 goals,Research only,59%,2ba1e9b0edb4a802891d6e24e74407ca9bc40952f1b2bfb0c44cf14abb13b21f,lost,NSH|OTT|20261130|team_total|over|NSH|2.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,OTT at NSH,OTT under 3.5 goals,Research only,63%,674a8343273b998d57d83d9516c14253a2699a4cfc21e71b8170768b20a04691,won,NSH|OTT|20261130|team_total|under|OTT|3.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CAR at NYR,NYR +1.5,Research only,65%,b61d0022331f6b70566ee7381e33cb1a4728ff8a4a047958fa3e0027da2ba3b8,lost,NYR|CAR|20261130|puck_line|home||1.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CAR at NYR,CAR under 3.5 goals,Research only,58%,b2100d320b600ab8021ab961fc0080eaa47b40b14d5e969aff97afbaea044b1e,lost,NYR|CAR|20261130|team_total|under|CAR|3.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CAR at NYR,Under 6.5 goals,Research only,60%,a76cf33fa87f2dadf228913583110290571a8b30380f867aa109c1a9ffbe7aa8,won,NYR|CAR|20261130|total_goals|under||6.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,Valeri Nichushkin to score,Research only,23%,35a4ed64716b5209310cc3c0b476ed5f8b0a13a811e05a5745d3fac82b4c7769,,PIT|CBJ|20261130|player_goals|over|Valeri Nichushkin|0.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,Tommy Novak under 1.5 shots on goal,Research only,42%,32efdd379e754396e1f192c0f753816053703e3f9152e187a16f9e7100856f6d,,PIT|CBJ|20261130|player_shots|under|Tommy Novak|1.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,Zach Werenski under 3.5 shots on goal,Research only,62%,dedd16c8c75260507f706c479c7410a6ba4d849b2c269e38707bf3059de504e2,,PIT|CBJ|20261130|player_shots|under|Zach Werenski|3.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CBJ at PIT,CBJ under 3.5 goals,Research only,63%,6b01637c74232e2f41d730bbbf57da1ea3f5ed2a769ba39be7ec2c4dfe0b4d1a,lost,PIT|CBJ|20261130|team_total|under|CBJ|3.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,PHI to win,Research only,48%,a0f0c15b5970ac2eca8aa9e5d6d5d455f1d26c2db4a5227252bd6716de910d44,,TOR|PHI|20261130|moneyline|away||,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,Auston Matthews to score,Research only,41%,5938f168c340781f672d8b317fa4bd4a9e8237562a7d936c77b7803ea773b2d1,,TOR|PHI|20261130|player_goals|over|Auston Matthews|0.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,John Tavares to score,Research only,29%,7f4ef25c16e94a4c970548ea92ca2d6ed9093e8295900402284acdd877e1eda3,,TOR|PHI|20261130|player_goals|over|John Tavares|0.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,PHI at TOR,Trevor Zegras under 1.5 shots on goal,Research only,45%,405df83f4e8b17b2f9bf6a6829fe9dfd582d5298f9c514e95532d16344ef84f8,,TOR|PHI|20261130|player_shots|under|Trevor Zegras|1.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,MTL at UTA,UTA +1.5,Research only,75%,e482bd4462b41e06c76638cad3458fba171045d6c2d44efce142f2342d7e5ee5,,UTA|MTL|20261130|puck_line|home||1.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,MTL at UTA,MTL under 3.5 goals,Research only,62%,c953b22d7fc34253b29e8f9cc6d769f857c80a76f96befa06b159df866a5bd62,,UTA|MTL|20261130|team_total|under|MTL|3.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,MTL at UTA,Under 6.5 goals,Research only,53%,3a438cfff46cc9e203a52c0efe62577ace6bee01b264c9afbee4a5d0288a5076,,UTA|MTL|20261130|total_goals|under||6.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,Kyle Connor under 3.5 shots on goal,Research only,47%,92d1372a7c32abcf20efc8abcc55c542f5ccec872a658a7150aa52e48e38d83c,,WPG|CHI|20261130|player_shots|under|Kyle Connor|3.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,Viggo Björck under 1.5 shots on goal,Research only,60%,8ebfab4862917fca159bdf08e441657a17db886f6a6aa962acdf34edb550e050,,WPG|CHI|20261130|player_shots|under|Viggo Björck|1.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,CHI +1.5,Research only,54%,4229035162ff389e97495ee012b02e223acc338f9c42051bb33ed8d19fdc5397,,WPG|CHI|20261130|puck_line|away||-1.5,2026-11-29T22:12:46.879351+00:00
+2026-11-29T22:12:46Z,2026-11-30,CHI at WPG,WPG under 3.5 goals,Research only,48%,b95da7b8f22f8e4e4cc014a1bfc851e227cba19e6f50a58b8bf340c82d94fbcf,,WPG|CHI|20261130|team_total|under|WPG|3.5,2026-11-29T22:12:46.879351+00:00
+2026-11-30T03:23:06Z,2026-11-30,OTT at NSH,Mavrik Bourque under 1.5 shots on goal,Research only,46%,de866f3403351a87cb3632ad3bf5804a1339bd29fcd784ade63717b5239185ee,,NSH|OTT|20261130|player_shots|under|Mavrik Bourque|1.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,CAR at NYR,Shayne Gostisbehere: no assist,Research only,59%,e45422e8508e96571114659ed8ae86ef7e419f3667b56bf3d02e6303ea03ea74,,NYR|CAR|20261130|player_assists|no|Shayne Gostisbehere|,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,CAR at NYR,Andrei Svechnikov: no point,Research only,43%,7e0378c40da63b96e7b601757c486a4dcd4316c3f1422e7173966194edaec041,,NYR|CAR|20261130|player_points|no|Andrei Svechnikov|,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,CBJ at PIT,Kent Johnson: no point,Research only,45%,3d590d8e898b26aa1538b93a20fcc98008d6a93ddf99faaf26bd18d59bcf1b98,,PIT|CBJ|20261130|player_points|under|Kent Johnson|0.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,PHI at TOR,Tyson Foerster: no point,Research only,54%,fcc936b75a156bdc626bc03862f763b854f948115e09e13254dfe991f75a50b1,,TOR|PHI|20261130|player_points|no|Tyson Foerster|,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,PHI at TOR,Kirill Marchenko: no point,Research only,44%,f9359762b2ac58fe238192424c368ec3816c44b4fcf2157f3afa96fe84172688,,TOR|PHI|20261130|player_points|under|Kirill Marchenko|0.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,PHI at TOR,Trevor Zegras: no point,Research only,47%,a62d58a85127e26c9517de650fd5b6b05083e090baab798fb186a26aae62c8fb,,TOR|PHI|20261130|player_points|under|Trevor Zegras|0.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,MTL at UTA,Cole Caufield: no assist,Research only,61%,136f2a32ab4cb498d1a8b2c10fc5fd10a7af8d6f0e4d4e4094ecded155f863a5,,UTA|MTL|20261130|player_assists|under|Cole Caufield|0.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,MTL at UTA,Logan Cooley: no assist,Research only,53%,ed25f8c897e4a429f9de78b425ed1de7c7de661a9f38b5bcea2f7211d9c1d3cd,,UTA|MTL|20261130|player_assists|under|Logan Cooley|0.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,CHI at WPG,Neal Pionk: no point,Research only,50%,23c7f09af2b06c752a134eb3dd3e29e1e13b92114106531e46ef865615a3d6db,,WPG|CHI|20261130|player_points|under|Neal Pionk|0.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T03:23:06Z,2026-11-30,CHI at WPG,Sam Rinzel under 1.5 shots on goal,Research only,50%,c4e23aa332b720c193c31d540dbfe19be20b5eb55f984abf6da7fa12143b3e4d,,WPG|CHI|20261130|player_shots|under|Sam Rinzel|1.5,2026-11-30T03:23:06.181097+00:00
+2026-11-30T04:20:33Z,2026-11-30,MTL at UTA,Lane Hutson under 1.5 shots on goal,Research only,47%,ad2fc386bcaf4ea673d5e2c5a6e5010c3b50bcf682598e5bc41ac71886852be0,,UTA|MTL|20261130|player_shots|under|Lane Hutson|1.5,2026-11-30T04:20:33.707755+00:00
+2026-11-30T08:27:53Z,2026-11-30,CAR at NYR,William Carrier: no assist,Research only,79%,b0a63e7a5fc38d66b9f96bcf133acf8f824d98f525f5184def9b6d6fe8b31978,,NYR|CAR|20261130|player_assists|under|William Carrier|0.5,2026-11-30T08:27:53.330183+00:00
+2026-11-30T08:27:53Z,2026-11-30,CBJ at PIT,PIT +1.5,Research only,77%,24dbfd6b8dfefb92b792146b3a360e74c6839cfb2f110b7f4d0ca06b131ac5bb,lost,PIT|CBJ|20261130|puck_line|home||1.5,2026-11-30T08:27:53.330183+00:00
+2026-11-30T10:03:09Z,2026-11-30,OTT at NSH,Fabian Zetterlund under 1.5 shots on goal,Research only,45%,02224e40fafdd02f3f67aacf700fa7ef6eb9ae46a8f5b460fe3b3d7d0373aa00,,NSH|OTT|20261130|player_shots|under|Fabian Zetterlund|1.5,2026-11-30T10:03:09.688002+00:00
+2026-11-30T10:03:09Z,2026-11-30,CAR at NYR,William Carrier: no point,Research only,69%,ccfa5398207cbe00feac59dc503d42cb923d89657afb3e903b1813dc53cb0816,,NYR|CAR|20261130|player_points|under|William Carrier|0.5,2026-11-30T10:03:09.688002+00:00
+2026-11-30T10:03:09Z,2026-11-30,PHI at TOR,Nick Paul under 1.5 shots on goal,Research only,60%,3e25db93531a672e5829221f7bed67bdbb50eeee84a885c50deb700cb39a9db6,,TOR|PHI|20261130|player_shots|under|Nick Paul|1.5,2026-11-30T10:03:09.688002+00:00
+2026-11-30T21:49:56Z,2026-11-30,CAR at NYR,Brandon Bussi over 20.5 saves,Research only,59%,6bcbf224d1ef887aa2a87a67268d9d568701d4b1141081f9e73f6087df4d76cd,,NYR|CAR|20261130|player_saves|over|Brandon Bussi|20.5,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,CBJ at PIT,Kris Letang: 1+ points,Research only,38%,53d5ee4360935b84d448a39c78ea1c365a5c5ab4e834ef2c69a0806b6bd2eea4,,PIT|CBJ|20261130|player_points|yes|Kris Letang|,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,CBJ at PIT,Hendrix Lapierre under 1.5 shots on goal,Research only,63%,ed511cf8c9453099cac6fd0e3496cbf139df54f1d87f8493f2c91408daae0b48,,PIT|CBJ|20261130|player_shots|under|Hendrix Lapierre|1.5,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,PHI at TOR,Morgan Rielly: 1+ assists,Research only,32%,3ccf15cd8a561a7bf18ac3562cbd6d6c678fc8ed65be838bd4c109934ac86408,,TOR|PHI|20261130|player_assists|over|Morgan Rielly|0.5,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,PHI at TOR,Easton Cowan: 1+ points,Research only,46%,9f63b57509712747b23168c7e8c3634879439ceca8c3a4b2cd51094728ee1240,,TOR|PHI|20261130|player_points|yes|Easton Cowan|,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,PHI at TOR,Dan Vladar under 23.5 saves,Research only,55%,5e2455fc3880022a6c7417a83e194192cb4c02130980ab063cd29cf328dcd790,,TOR|PHI|20261130|player_saves|under|Dan Vladar|23.5,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,MTL at UTA,Clayton Keller: no assist,Research only,45%,582079555b31d66febf32080be54de6530da5a23a04d8d9f6f1ba39deb6e23b4,,UTA|MTL|20261130|player_assists|no|Clayton Keller|,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,MTL at UTA,Dylan Guenther under 2.5 shots on goal,Research only,52%,ba0064a04776a036ec610c5b8b84fb48e53d83cc133aa096caa50e3be663fe51,,UTA|MTL|20261130|player_shots|under|Dylan Guenther|2.5,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,CHI at WPG,Brayden Yager: no point,Research only,75%,dfe6ea9987b7637c5667685a461c9ca3bcb8164d0b0a17b6133c5e62c866f931,,WPG|CHI|20261130|player_points|no|Brayden Yager|,2026-11-30T21:49:56.198852+00:00
+2026-11-30T21:49:56Z,2026-11-30,CHI at WPG,Stuart Skinner over 19.5 saves,Research only,57%,c137dfc9b714d206a2759c1500c3842abaee319fee73b7d05162581ade3fd27f,,WPG|CHI|20261130|player_saves|over|Stuart Skinner|19.5,2026-11-30T21:49:56.198852+00:00
+2026-11-30T23:29:56Z,2026-11-30,CBJ at PIT,Cam Talbot over 24.5 saves,Research only,55%,ae46b326affb16cd15f590c24a969453888b36188e7d16c34732db1764c061c2,,PIT|CBJ|20261130|player_saves|over|Cam Talbot|24.5,2026-11-30T23:29:56.778593+00:00
+2026-11-30T23:29:56Z,2026-11-30,PHI at TOR,Sean Couturier: 1+ points,Research only,34%,32bb442535f25747d3cde897bc1b8d644171243ec8bf27f9a24eaa34c2f5ff63,,TOR|PHI|20261130|player_points|yes|Sean Couturier|,2026-11-30T23:29:56.778593+00:00
