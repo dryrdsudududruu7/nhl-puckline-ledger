@@ -1,15 +1,15 @@
-logged_at_utc,game_day,game,pick,label,model_chance,commitment,result
-2026-11-28T18:19:56Z,2026-11-29,VAN at BOS,VAN +1.5,Research only,56%,80537f2a5de18bc1503b312cde0b4049f6bc2ab3b655044a644ab22d82810f11,won
-2026-11-28T18:19:56Z,2026-11-29,VAN at BOS,BOS under 3.5 goals,Research only,49%,4dddc4403098f5d40f97bccf1f04cb7690cfd8a1a95f8ed0089bd47d9711b148,lost
-2026-11-28T18:19:56Z,2026-11-29,VAN at BOS,Under 6.5 goals,Research only,56%,eacad65d5a64c76208a926526876c7a262b6fc66ce4486ae50123262eea318f0,lost
-2026-11-28T18:19:56Z,2026-11-29,MIN at CHI,CHI +1.5,Research only,59%,6a0158d7375b4faada526b9f023726bc44038981faae911339fa640180442de7,won
-2026-11-28T18:19:56Z,2026-11-29,MIN at CHI,MIN under 3.5 goals,Research only,53%,d53a50b89f92a30ecb35c4eed1545c32f1082487aa694acac98e1b561a11405d,won
-2026-11-29T03:00:56Z,2026-11-29,VAN at BOS,Filip Hronek: no assist,Research only,63%,efc4bd08f38728b7109e86bc695f9abb9b2403c6107d33a23c65b18e92066a21,lost
-2026-11-29T03:00:56Z,2026-11-29,MIN at CHI,Blake Coleman to score,Research only,24%,875f78d8f28642c1b9093565af0d2088da515f0fe180e538f4e4361fa2ac2071,lost
-2026-11-29T07:30:44Z,2026-11-29,VAN at BOS,JJ Peterka: no point,Research only,41%,348f2405153f9f157380c8fe2ef3351a24a7510700f1fa075f8afb7de4883d12,lost
-2026-11-29T07:30:44Z,2026-11-29,VAN at BOS,Jonathan Lekkerimäki under 1.5 shots on goal,Research only,50%,abf10df81ecc6e465154e4b6fa65fe20d6aa6f80dd31e08da346865d56e6ea15,won
-2026-11-29T07:30:44Z,2026-11-29,MIN at CHI,Brock Faber: no assist,Research only,57%,cbb3cdd689b88ed35275a5ff133c28b525989cbee5e5b2cba71c1974eec4c3d1,won
-2026-11-29T07:30:44Z,2026-11-29,MIN at CHI,Joel Eriksson Ek: no assist,Research only,56%,874b9bf715eb0a6cfb4d977652bcdb9c20835278705ccf4f1f3e468a215d0f78,won
-2026-11-29T08:56:42Z,2026-11-29,MIN at CHI,Kirill Kaprizov under 1.5 points,Research only,59%,8023e4414aae00712e1c6ce0078cf95f766b860f7e40c7c407694212d6548e5d,won
-2026-11-29T18:47:00Z,2026-11-29,MIN at CHI,Filip Gustavsson over 19.5 saves,Research only,57%,bad34579272d96e61ecc7fb46e0134ff30c214b30de6fdf49b9d573c3ac3b5ea,lost
-2026-11-29T18:47:00Z,2026-11-29,MIN at CHI,Spencer Knight under 26.5 saves,Research only,56%,46b1bfc511484fe1e6e5f4ea10a31381ac14d795653ae7b843f2306d053b3e69,won
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-11-28T18:19:56Z,2026-11-29,VAN at BOS,VAN +1.5,Research only,56%,80537f2a5de18bc1503b312cde0b4049f6bc2ab3b655044a644ab22d82810f11,won,BOS|VAN|20261129|puck_line|away||-1.5,2026-11-28T18:19:56.022071+00:00
+2026-11-28T18:19:56Z,2026-11-29,VAN at BOS,BOS under 3.5 goals,Research only,49%,4dddc4403098f5d40f97bccf1f04cb7690cfd8a1a95f8ed0089bd47d9711b148,lost,BOS|VAN|20261129|team_total|under|BOS|3.5,2026-11-28T18:19:56.022071+00:00
+2026-11-28T18:19:56Z,2026-11-29,VAN at BOS,Under 6.5 goals,Research only,56%,eacad65d5a64c76208a926526876c7a262b6fc66ce4486ae50123262eea318f0,lost,BOS|VAN|20261129|total_goals|under||6.5,2026-11-28T18:19:56.022071+00:00
+2026-11-28T18:19:56Z,2026-11-29,MIN at CHI,CHI +1.5,Research only,59%,6a0158d7375b4faada526b9f023726bc44038981faae911339fa640180442de7,won,CHI|MIN|20261129|puck_line|home||1.5,2026-11-28T18:19:56.022071+00:00
+2026-11-28T18:19:56Z,2026-11-29,MIN at CHI,MIN under 3.5 goals,Research only,53%,d53a50b89f92a30ecb35c4eed1545c32f1082487aa694acac98e1b561a11405d,won,CHI|MIN|20261129|team_total|under|MIN|3.5,2026-11-28T18:19:56.022071+00:00
+2026-11-29T03:00:56Z,2026-11-29,VAN at BOS,Filip Hronek: no assist,Research only,63%,efc4bd08f38728b7109e86bc695f9abb9b2403c6107d33a23c65b18e92066a21,lost,BOS|VAN|20261129|player_assists|no|Filip Hronek|,2026-11-29T03:00:56.930799+00:00
+2026-11-29T03:00:56Z,2026-11-29,MIN at CHI,Blake Coleman to score,Research only,24%,875f78d8f28642c1b9093565af0d2088da515f0fe180e538f4e4361fa2ac2071,lost,CHI|MIN|20261129|player_goal_anytime|yes|Blake Coleman|,2026-11-29T03:00:56.930799+00:00
+2026-11-29T07:30:44Z,2026-11-29,VAN at BOS,JJ Peterka: no point,Research only,41%,348f2405153f9f157380c8fe2ef3351a24a7510700f1fa075f8afb7de4883d12,lost,BOS|VAN|20261129|player_points|under|JJ Peterka|0.5,2026-11-29T07:30:44.923239+00:00
+2026-11-29T07:30:44Z,2026-11-29,VAN at BOS,Jonathan Lekkerimäki under 1.5 shots on goal,Research only,50%,abf10df81ecc6e465154e4b6fa65fe20d6aa6f80dd31e08da346865d56e6ea15,won,BOS|VAN|20261129|player_shots|under|Jonathan Lekkerimäki|1.5,2026-11-29T07:30:44.923239+00:00
+2026-11-29T07:30:44Z,2026-11-29,MIN at CHI,Brock Faber: no assist,Research only,57%,cbb3cdd689b88ed35275a5ff133c28b525989cbee5e5b2cba71c1974eec4c3d1,won,CHI|MIN|20261129|player_assists|no|Brock Faber|,2026-11-29T07:30:44.923239+00:00
+2026-11-29T07:30:44Z,2026-11-29,MIN at CHI,Joel Eriksson Ek: no assist,Research only,56%,874b9bf715eb0a6cfb4d977652bcdb9c20835278705ccf4f1f3e468a215d0f78,won,CHI|MIN|20261129|player_assists|under|Joel Eriksson Ek|0.5,2026-11-29T07:30:44.923239+00:00
+2026-11-29T08:56:42Z,2026-11-29,MIN at CHI,Kirill Kaprizov under 1.5 points,Research only,59%,8023e4414aae00712e1c6ce0078cf95f766b860f7e40c7c407694212d6548e5d,won,CHI|MIN|20261129|player_points|under|Kirill Kaprizov|1.5,2026-11-29T08:56:42.463135+00:00
+2026-11-29T18:47:00Z,2026-11-29,MIN at CHI,Filip Gustavsson over 19.5 saves,Research only,57%,bad34579272d96e61ecc7fb46e0134ff30c214b30de6fdf49b9d573c3ac3b5ea,lost,CHI|MIN|20261129|player_saves|over|Filip Gustavsson|19.5,2026-11-29T18:47:00.754269+00:00
+2026-11-29T18:47:00Z,2026-11-29,MIN at CHI,Spencer Knight under 26.5 saves,Research only,56%,46b1bfc511484fe1e6e5f4ea10a31381ac14d795653ae7b843f2306d053b3e69,won,CHI|MIN|20261129|player_saves|under|Spencer Knight|26.5,2026-11-29T18:47:00.754269+00:00
