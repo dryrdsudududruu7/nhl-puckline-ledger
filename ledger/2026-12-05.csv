@@ -23,3 +23,4 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,l
 2026-12-04T19:16:52Z,2026-12-05,WPG at VGK,WPG +1.5,Research only,66%,be8f84378a18b632f5d7916b0185817fe6920c79f8f3eb9e6f69303048e76dd3,,VGK|WPG|20261205|puck_line|away||-1.5,2026-12-04T19:16:52.786953+00:00
 2026-12-04T19:16:52Z,2026-12-05,WPG at VGK,VGK under 3.5 goals,Research only,54%,c459a557016dbc27495de539a3cc94cd87b198789f00635b1c9214744fa5e513,,VGK|WPG|20261205|team_total|under|VGK|3.5,2026-12-04T19:16:52.786953+00:00
 2026-12-04T19:16:52Z,2026-12-05,WPG at VGK,Under 6.5 goals,Research only,53%,21bb9dcc7d980a193c6d82ebc6fd624d753f4aa979fad93535c9bc5aa31d1d8a,,VGK|WPG|20261205|total_goals|under||6.5,2026-12-04T19:16:52.786953+00:00
+2026-12-04T21:52:12Z,2026-12-05,FLA at MTL,Matthew Tkachuk to score,Research only,31%,4906fae64a1149bb3947cd38603ff15f2b8e333adcdbfdf4aa1d93adfa422333,,MTL|FLA|20261205|player_goal_anytime|yes|Matthew Tkachuk|,2026-12-04T21:52:12.084168+00:00
