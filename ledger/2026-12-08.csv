@@ -4,3 +4,4 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,l
 2026-12-07T22:51:40Z,2026-12-08,BOS at FLA,BOS +1.5,Research only,69%,fb13e676d81754da7ce89b318da1c4d45abb481c446badd65c8afab5943efcce,,FLA|BOS|20261208|puck_line|away||-1.5,2026-12-07T22:51:40.113190+00:00
 2026-12-07T22:51:40Z,2026-12-08,ANA at OTT,ANA +1.5,Research only,62%,b81ecdae065b160486e745f895c74589c92b03fe17be256af981b4c67cb1c291,,OTT|ANA|20261208|puck_line|away||-1.5,2026-12-07T22:51:40.113190+00:00
 2026-12-07T22:51:40Z,2026-12-08,SEA at SJS,SEA +1.5,Research only,73%,b29dc60cfc2a0184903ea6882c869e33ffa80b4e0b61b9791783522a4d2f8081,,SJS|SEA|20261208|puck_line|away||-1.5,2026-12-07T22:51:40.113190+00:00
+2026-12-07T23:55:11Z,2026-12-08,ANA at OTT,Mikael Granlund to score,Research only,24%,2b03d2ef8773b57cfefdc711804d855b47fb61b73e9acfb3c4a3aeeb91a8ceb8,,OTT|ANA|20261208|player_goal_anytime|yes|Mikael Granlund|,2026-12-07T23:55:11.260402+00:00
