@@ -1,5 +1,5 @@
 logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
-2026-12-06T22:25:07Z,2026-12-07,COL at NYI,COL to win,Research only,62%,27577d599d2ff2b5f884a1d760e90ec5a38d97d4591bd6d707413bdd647f04ad,,NYI|COL|20261207|moneyline|away||,2026-12-06T22:25:07.598131+00:00
+2026-12-06T22:25:07Z,2026-12-07,COL at NYI,COL to win,Research only,62%,27577d599d2ff2b5f884a1d760e90ec5a38d97d4591bd6d707413bdd647f04ad,won,NYI|COL|20261207|moneyline|away||,2026-12-06T22:25:07.598131+00:00
 2026-12-06T22:25:07Z,2026-12-07,NJD at NYR,Adam Fox: 1+ assists,Research only,54%,00ce6bc8bf52f55a4f7bba3abf4861991a72632444e9581b646e1fd6687cd9fd,,NYR|NJD|20261207|player_assists|over|Adam Fox|0.5,2026-12-06T22:25:07.598131+00:00
 2026-12-06T22:25:07Z,2026-12-07,NJD at NYR,J.T. Miller: 1+ assists,Research only,47%,526eb466fb4fc7199669920b680a2accd953e63e20a1827630a73b94f2afb741,,NYR|NJD|20261207|player_assists|over|J.T. Miller|0.5,2026-12-06T22:25:07.598131+00:00
 2026-12-06T22:25:07Z,2026-12-07,NJD at NYR,NYR +1.5,Research only,71%,cf6eff6c5654e4e6fd87f07169573bc30e37aa1f1f5832313608a1910c951559,,NYR|NJD|20261207|puck_line|home||1.5,2026-12-06T22:25:07.598131+00:00
@@ -23,3 +23,6 @@ logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,l
 2026-12-07T10:02:26Z,2026-12-07,CBJ at TBL,Gage Goncalves under 1.5 shots on goal,Research only,58%,6482e4c3cbef8f2377f60ee7e807f60280ffda4f817122ede3bd5ed0c663b7cc,,TBL|CBJ|20261207|player_shots|under|Gage Goncalves|1.5,2026-12-07T10:02:26.812352+00:00
 2026-12-07T10:02:26Z,2026-12-07,WSH at VAN,Pierre-Luc Dubois: no point,Research only,47%,3df692d0435b1b027780a56342972b26a43755fb18951c641e8812269a38458b,,VAN|WSH|20261207|player_points|no|Pierre-Luc Dubois|,2026-12-07T10:02:26.812352+00:00
 2026-12-07T10:02:26Z,2026-12-07,WSH at VAN,Alex Ovechkin under 1.5 shots on goal,Research only,48%,65030f1109cbc858ad19fd23bcc3478fe8c1f2cadc565bd1cc9512a77b8b04fc,,VAN|WSH|20261207|player_shots|under|Alex Ovechkin|1.5,2026-12-07T10:02:26.812352+00:00
+2026-12-07T22:51:40Z,2026-12-07,NJD at NYR,Connor Hellebuyck over 22.5 saves,Research only,58%,131190c67f5da11519621f4213e4ebb3460258c3accd7b96f92f4f00a8efb7ef,,NYR|NJD|20261207|player_saves|over|Connor Hellebuyck|22.5,2026-12-07T22:51:40.113190+00:00
+2026-12-07T22:51:40Z,2026-12-07,CBJ at TBL,John Carlson: 1+ assists,Research only,46%,8dd5aa0e1a15d6a5f3652a422524ec629d04c4221740a6cb18d56fe1543421b5,,TBL|CBJ|20261207|player_assists|over|John Carlson|0.5,2026-12-07T22:51:40.113190+00:00
+2026-12-07T22:51:40Z,2026-12-07,CBJ at TBL,Gage Goncalves: no point,Research only,57%,c509bea93e69039127c158fffb1389a5abc7246b373d1e13e4d306674f915d7c,,TBL|CBJ|20261207|player_points|no|Gage Goncalves|,2026-12-07T22:51:40.113190+00:00
