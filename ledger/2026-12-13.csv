@@ -1,0 +1,5 @@
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-12-12T18:51:21Z,2026-12-13,BOS at CAR,Taylor Hall to score,Research only,24%,691ca8db66a45c798c2152aac4486bb28354dd3ffb20a049237b128b753bc7ec,,CAR|BOS|20261213|player_goals|yes|Taylor Hall|,2026-12-12T18:51:21.538613+00:00
+2026-12-12T18:51:21Z,2026-12-13,BOS at CAR,Andrei Svechnikov under 2.5 shots on goal,Research only,46%,60721e6b58e58f210e53d4d1f32113efcb0f3d6b8f98e298f7fdcd8969a6d033,,CAR|BOS|20261213|player_shots|under|Andrei Svechnikov|2.5,2026-12-12T18:51:21.538613+00:00
+2026-12-12T18:51:21Z,2026-12-13,TBL at STL,TBL to win,Research only,59%,a8d918f97d79b96a47ce51751a1201f9fd57fd14aaf2c02d3272da0ba9b7b454,,STL|TBL|20261213|moneyline|away||,2026-12-12T18:51:21.538613+00:00
+2026-12-12T18:51:21Z,2026-12-13,ANA at TOR,ANA to win,Research only,48%,c3fa3017838744b399f7cd5971e724044835cb23b44b50dec8b1d1937e9c31bf,,TOR|ANA|20261213|moneyline|away||,2026-12-12T18:51:21.538613+00:00
