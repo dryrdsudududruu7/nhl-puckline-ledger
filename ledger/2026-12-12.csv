@@ -1,2 +1,4 @@
 logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
 2026-12-11T19:51:35Z,2026-12-12,UTA at CHI,CHI to win,Research only,38%,f91e2f3c9aa67a16462f0b0999637ec8adf9e1e5312b82dd62e06bd716e5a3fa,,CHI|UTA|20261212|moneyline|home||,2026-12-11T19:51:35.034889+00:00
+2026-12-12T01:51:35Z,2026-12-12,NJD at BOS,Arseny Gritsyuk to score,Research only,26%,af0af61c225a18406b1ee5b2492cdf3e5c411a340a2faaac4f6f8bca6f79b139,,BOS|NJD|20261212|player_goal_anytime|yes|Arseny Gritsyuk|,2026-12-12T01:51:35.536501+00:00
+2026-12-12T01:51:35Z,2026-12-12,NJD at BOS,Timo Meier to score,Research only,32%,36edcedda602f704f54968a656899a0049798a1fdc40880e8d2cb75b2dab52a2,,BOS|NJD|20261212|player_goal_anytime|yes|Timo Meier|,2026-12-12T01:51:35.536501+00:00
