@@ -1,0 +1,6 @@
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-12-13T19:51:30Z,2026-12-14,UTA at COL,COL to win,Research only,62%,df691c69d6f4d0b572f5d07e6111a0d4c516287b2b3ed40aac23bd5178b76c7a,,COL|UTA|20261214|moneyline|home||,2026-12-13T19:51:30.120358+00:00
+2026-12-13T19:51:30Z,2026-12-14,UTA at COL,Brock Nelson to score,Research only,31%,f7bdafc2a343037da6c30383127d731fe1ac3f5b7930e26c31bd268e7261ea12,,COL|UTA|20261214|player_goals|over|Brock Nelson|0.5,2026-12-13T19:51:30.120358+00:00
+2026-12-13T19:51:30Z,2026-12-14,UTA at COL,Nazem Kadri to score,Research only,31%,33d75819310b209e2931d412a2acbfefb52b0568d69ae8cce354a96560947b29,,COL|UTA|20261214|player_goals|over|Nazem Kadri|0.5,2026-12-13T19:51:30.120358+00:00
+2026-12-13T19:51:30Z,2026-12-14,BUF at OTT,BUF to win,Research only,42%,472a0e2dd70f2f0aeb54e4f7e849c36d905ff5235bfcfba06ff61e5accf94b33,,OTT|BUF|20261214|moneyline|away||,2026-12-13T19:51:30.120358+00:00
+2026-12-13T19:51:30Z,2026-12-14,FLA at PHI,PHI to win,Research only,48%,5eac3ea3a174de25723794b8d40f8b6c345e64ced37f1d7b52ed8416665d1b64,,PHI|FLA|20261214|moneyline|home||,2026-12-13T19:51:30.120358+00:00
