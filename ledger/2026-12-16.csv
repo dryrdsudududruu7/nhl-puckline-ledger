@@ -1,0 +1,3 @@
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-12-16T00:51:20Z,2026-12-16,NYR at PHI,Travis Konecny to score,Research only,28%,32e32a51028adfc7ca511d5b51e66c12e647c7420f2f9ae8404346704747c6ed,,PHI|NYR|20261216|player_goal_anytime|yes|Travis Konecny|,2026-12-16T00:51:20.363034+00:00
+2026-12-16T00:51:20Z,2026-12-16,NYR at PHI,Tyson Foerster to score,Research only,30%,88cbd052ffcf8cd4fd6d8eebd12ff13dedc59ff249b240eba2577cf9797cbcc7,,PHI|NYR|20261216|player_goal_anytime|yes|Tyson Foerster|,2026-12-16T00:51:20.363034+00:00
