@@ -1,0 +1,3 @@
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-12-18T22:51:32Z,2026-12-19,BOS at NJD,BOS to win,Research only,39%,0b6531c389a226bc4e99741a7437f747f94089d1218c73d62a32c85609159922,,NJD|BOS|20261219|moneyline|away||,2026-12-18T22:51:32.774697+00:00
+2026-12-18T22:51:32Z,2026-12-19,SJS at VAN,Liam Ohgren to score,Research only,22%,a012a5bb716030065412424aa2def31cc50e5faf85be5be42f282f7fe238e3de,,VAN|SJS|20261219|player_goal_anytime|yes|Liam Ohgren|,2026-12-18T22:51:32.774697+00:00
