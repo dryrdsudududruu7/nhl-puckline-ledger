@@ -1,0 +1,5 @@
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-12-20T21:51:19Z,2026-12-21,WSH at TOR,Auston Matthews to score,Research only,41%,e1c506d157a36ff9f04f8bd20792d8aedb1971bbd74f04572600573ad26f0383,,TOR|WSH|20261221|player_goal_anytime|yes|Auston Matthews|,2026-12-20T21:51:19.664160+00:00
+2026-12-20T21:51:19Z,2026-12-21,WSH at TOR,Dylan Strome to score,Research only,23%,a0904576c8b0bfaf8609d9870b68786a38d330612b393f65becd72e9223159cd,,TOR|WSH|20261221|player_goal_anytime|yes|Dylan Strome|,2026-12-20T21:51:19.664160+00:00
+2026-12-20T21:51:19Z,2026-12-21,WSH at TOR,Tom Wilson to score,Research only,23%,650e337ffe78bfb7e90c36b0cfd0260e3a55604df2a3598283920a2497b720e3,,TOR|WSH|20261221|player_goal_anytime|yes|Tom Wilson|,2026-12-20T21:51:19.664160+00:00
+2026-12-20T21:51:19Z,2026-12-21,UTA at VAN,VAN to win,Research only,31%,f4b04c4dd56b353602b48b3f590b53aa8c6b34d0da2d9f1256dc1197d510445b,,VAN|UTA|20261221|moneyline|home||,2026-12-20T21:51:19.664160+00:00
