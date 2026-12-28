@@ -1,6 +1,6 @@
 logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
-2026-12-26T16:31:09Z,2026-12-27,DAL at MTL,DAL to win,Research only,56%,c2e80b1503dabe82f4edcde23c4a088cfe009e731d8e74dacb45315e592ab6b0,,MTL|DAL|20261227|moneyline|away||,2026-12-26T16:31:09.783900+00:00
-2026-12-26T16:31:09Z,2026-12-27,BOS at NJD,BOS to win,Research only,40%,3c02fb9d015627d598cf2cb1e335c783918fd16c2a475ea6ca1ca874e1472be6,,NJD|BOS|20261227|moneyline|away||,2026-12-26T16:31:09.783900+00:00
+2026-12-26T16:31:09Z,2026-12-27,DAL at MTL,DAL to win,Research only,56%,c2e80b1503dabe82f4edcde23c4a088cfe009e731d8e74dacb45315e592ab6b0,lost,MTL|DAL|20261227|moneyline|away||,2026-12-26T16:31:09.783900+00:00
+2026-12-26T16:31:09Z,2026-12-27,BOS at NJD,BOS to win,Research only,40%,3c02fb9d015627d598cf2cb1e335c783918fd16c2a475ea6ca1ca874e1472be6,won,NJD|BOS|20261227|moneyline|away||,2026-12-26T16:31:09.783900+00:00
 2026-12-27T05:48:41Z,2026-12-27,COL at ANA,Stian Solberg: 1+ points,Research only,42%,6eb519e03692531badcc0496b231619945fe14055eaf12a4e214985342a0930c,,ANA|COL|20261227|player_points|over|Stian Solberg|0.5,2026-12-27T05:48:41.138357+00:00
 2026-12-27T05:48:41Z,2026-12-27,COL at ANA,Cale Makar under 2.5 shots on goal,Research only,50%,cb34d725e70e8c04f0d9b20fae74e52a91ddf167bef32bfa4de4fc9578e1fef9,,ANA|COL|20261227|player_shots|under|Cale Makar|2.5,2026-12-27T05:48:41.138357+00:00
 2026-12-27T05:48:41Z,2026-12-27,COL at ANA,Cutter Gauthier under 4.5 shots on goal,Research only,66%,a691efdd263b8668857761ec0dd422f9eb3258c8c12af9ec86d5ae1d86f4b302,,ANA|COL|20261227|player_shots|under|Cutter Gauthier|4.5,2026-12-27T05:48:41.138357+00:00
