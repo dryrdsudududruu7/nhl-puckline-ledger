@@ -1,5 +1,5 @@
 logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
-2026-12-28T00:16:16Z,2026-12-28,LAK at VAN,VAN to win,Research only,34%,8237e95583bb83a422ac6cbc167b0850e0d146b877c6392f3041dc3a9e567343,,VAN|LAK|20261228|moneyline|home||,2026-12-28T00:16:16.241860+00:00
+2026-12-28T00:16:16Z,2026-12-28,LAK at VAN,VAN to win,Research only,34%,8237e95583bb83a422ac6cbc167b0850e0d146b877c6392f3041dc3a9e567343,lost,VAN|LAK|20261228|moneyline|home||,2026-12-28T00:16:16.241860+00:00
 2026-12-28T06:40:21Z,2026-12-28,DET at BUF,Alex DeBrincat under 3.5 shots on goal,Research only,59%,02b82329c92da7fc415ab60b8a0d7dba6cd18baaa9ebf070f2d4749ff4716edc,,BUF|DET|20261228|player_shots|under|Alex DeBrincat|3.5,2026-12-28T06:40:21.112932+00:00
 2026-12-28T06:40:21Z,2026-12-28,DET at BUF,Emmitt Finnie under 1.5 shots on goal,Research only,46%,4bbf205bb427ad7e82ba6c84a8b5d81cb2f48b7402457152ba007a8c19897fff,,BUF|DET|20261228|player_shots|under|Emmitt Finnie|1.5,2026-12-28T06:40:21.112932+00:00
 2026-12-28T06:40:21Z,2026-12-28,DET at BUF,Lucas Raymond under 2.5 shots on goal,Research only,57%,728716befd289a06309d02884b242ba42f4b5cb0b14c1e5afcce3cb1c93ff1e2,,BUF|DET|20261228|player_shots|under|Lucas Raymond|2.5,2026-12-28T06:40:21.112932+00:00
