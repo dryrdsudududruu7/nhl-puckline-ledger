@@ -1,2 +1,3 @@
 logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
 2026-12-29T18:10:30Z,2026-12-30,BUF at FLA,BUF to win,Research only,42%,3e3ea580b1e487cff813cb494a5139bffee59303d0bdf11589fa46e96ce22578,,FLA|BUF|20261230|moneyline|away||,2026-12-29T18:10:30.834705+00:00
+2026-12-29T21:52:42Z,2026-12-30,EDM at BOS,David Pastrnak to score,Research only,41%,567e0b3a3ad37bb6f13d3cc7e456abb5dbc3a7ae642b4d84940b842de31ea5a5,,BOS|EDM|20261230|player_goal_anytime|yes|David Pastrnak|,2026-12-29T21:52:42.579919+00:00
