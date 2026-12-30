@@ -1,0 +1,5 @@
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2026-12-30T21:29:03Z,2026-12-31,COL at UTA,Brock Nelson to score,Research only,28%,46632c711263500a3daa3fa462e25d84578d91e361c1d11802d2daa0d9bd532c,,UTA|COL|20261231|player_goal_anytime|yes|Brock Nelson|,2026-12-30T21:29:03.042604+00:00
+2026-12-30T21:29:03Z,2026-12-31,COL at UTA,Nathan MacKinnon to score,Research only,41%,9b673446ba4efbf33834457d5c28dacac2965f38fbb5b336736096cbb98a3512,,UTA|COL|20261231|player_goal_anytime|yes|Nathan MacKinnon|,2026-12-30T21:29:03.042604+00:00
+2026-12-30T21:29:03Z,2026-12-31,COL at UTA,Nick Schmaltz to score,Research only,29%,42a9681bfefbb99fd06f934e27cf2b6b4ee974549ea3a09b4d487ac92d700223,,UTA|COL|20261231|player_goal_anytime|yes|Nick Schmaltz|,2026-12-30T21:29:03.042604+00:00
+2026-12-30T21:29:03Z,2026-12-31,COL at UTA,Vincent Trocheck to score,Research only,22%,a5fc902a07f8be092eb8a97fb3bbd7e413d4b79856b71db902207c2c07030893,,UTA|COL|20261231|player_goal_anytime|yes|Vincent Trocheck|,2026-12-30T21:29:03.042604+00:00
