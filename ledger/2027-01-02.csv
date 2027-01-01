@@ -1,2 +1,5 @@
 logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
 2027-01-01T18:21:32Z,2027-01-02,MTL at FLA,MTL to win,Research only,49%,e42142aa072fe50197ed9c22039359f1fd8ae13851e319d560b383a964b9c8f7,,FLA|MTL|20270102|moneyline|away||,2027-01-01T18:21:32.969902+00:00
+2027-01-01T21:44:20Z,2027-01-02,MTL at FLA,Carter Verhaeghe to score,Research only,30%,028d6c3d0248c3991ef514f77b474a0f304747548e8bd8318daa891d5ca1a6bf,,FLA|MTL|20270102|player_goal_anytime|yes|Carter Verhaeghe|,2027-01-01T21:44:20.529896+00:00
+2027-01-01T21:44:20Z,2027-01-02,MTL at FLA,Sam Bennett to score,Research only,29%,172bdc1a8167b51605ea8099a57afd007ddcc1bb95e0fbc6286f3ab041074002,,FLA|MTL|20270102|player_goal_anytime|yes|Sam Bennett|,2027-01-01T21:44:20.529896+00:00
+2027-01-01T21:44:20Z,2027-01-02,MTL at FLA,Sam Reinhart to score,Research only,41%,25336588f49fa596ba4ba039efc1ab8b11fdb260ae9071e29dec032b6a10a3d0,,FLA|MTL|20270102|player_goal_anytime|yes|Sam Reinhart|,2027-01-01T21:44:20.529896+00:00
