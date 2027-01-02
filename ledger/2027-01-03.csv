@@ -1,0 +1,2 @@
+logged_at_utc,game_day,game,pick,label,model_chance,commitment,result,pick_key,logged_at_exact
+2027-01-02T16:59:01Z,2027-01-03,PHI at ANA,PHI to win,Research only,47%,f64359ef474093958f062f820e79335500b0169bdfe647026c12743debeeb026,,ANA|PHI|20270103|moneyline|away||,2027-01-02T16:59:01.637741+00:00
